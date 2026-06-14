@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "task-tracker",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "/Users/jamiemacmini/.openclaw/workspace/Dayu-AgentSkills/04-工具和应用/task-tracker", "-l", "3847"],
+      "port": 3847
+    }
+  ]
+}
